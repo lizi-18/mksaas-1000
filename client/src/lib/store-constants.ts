@@ -1,7 +1,7 @@
 export const STORE_IMAGES = {
-  hero: '/spark/app/app_17m7rexcwrg/runtime/api/v1/storage/object/bucket_aadlevcsbrggy_static/static%2Faadleutdylqjq_ve_miaoda',
-  craftHands: '/spark/app/app_17m7rexcwrg/runtime/api/v1/storage/object/bucket_aadlevcsbrggy_static/static%2Faadleuunwqieo_ve_miaoda',
-  strawMacro: '/spark/app/app_17m7rexcwrg/runtime/api/v1/storage/object/bucket_aadlevcsbrggy_static/static%2Faadleuxxwjaaq_ve_miaoda',
+  hero: '/images/hero.jpg',
+  craftHands: '/images/craft-hands.jpg',
+  strawMacro: '/images/straw-macro.jpg',
 } as const;
 
 export type RoomSceneId = 'living' | 'dining' | 'study';
@@ -20,7 +20,7 @@ export const ROOM_SCENES: RoomScene[] = [
   {
     id: 'living',
     label: 'Living room',
-    imageUrl: '/spark/app/app_17m7rexcwrg/runtime/api/v1/storage/object/bucket_aadlevcsbrggy_static/static%2Faadleurpu5mco_ve_miaoda',
+    imageUrl: '/images/room-living.jpg',
     wallX: 50,
     wallY: 34,
     wallWidth: 26,
@@ -29,7 +29,7 @@ export const ROOM_SCENES: RoomScene[] = [
   {
     id: 'dining',
     label: 'Dining room',
-    imageUrl: '/spark/app/app_17m7rexcwrg/runtime/api/v1/storage/object/bucket_aadlevcsbrggy_static/static%2Faadleuolhgmdg_ve_miaoda',
+    imageUrl: '/images/room-dining.jpg',
     wallX: 50,
     wallY: 34,
     wallWidth: 25,
@@ -38,7 +38,7 @@ export const ROOM_SCENES: RoomScene[] = [
   {
     id: 'study',
     label: 'Study',
-    imageUrl: '/spark/app/app_17m7rexcwrg/runtime/api/v1/storage/object/bucket_aadlevcsbrggy_static/static%2Faadleuou4pcfg_ve_miaoda',
+    imageUrl: '/images/room-study.jpg',
     wallX: 50,
     wallY: 33,
     wallWidth: 23,

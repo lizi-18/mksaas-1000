@@ -3,8 +3,6 @@
  * Image paths mirror the artworks in the Golden Stalk collection so every
  * preview links back to a real product page.
  */
-const STUDIO_IMAGE_BASE =
-  '/spark/app/app_17m7rexcwrg/runtime/api/v1/storage/object/bucket_aadlevcsbrggy_static/static%2F';
 
 export interface StudioLook {
   slug: string;
@@ -20,7 +18,7 @@ export const STUDIO_LOOKS: StudioLook[] = [
   {
     slug: 'crane-at-dawn',
     title: 'Crane at Dawn',
-    imageUrl: `${STUDIO_IMAGE_BASE}aadleupmoz4li_ve_miaoda`,
+    imageUrl: '/artworks/crane-at-dawn.jpg',
     productSlug: 'crane-at-dawn',
     keywords: ['crane', 'dawn', 'reed', 'bird', 'mist', 'gold'],
     mood: 'Golden Hour',
@@ -30,7 +28,7 @@ export const STUDIO_LOOKS: StudioLook[] = [
   {
     slug: 'tiger-in-tall-grass',
     title: 'Tiger in Tall Grass',
-    imageUrl: `${STUDIO_IMAGE_BASE}aadleumk6dueg_ve_miaoda`,
+    imageUrl: '/artworks/tiger-in-tall-grass.jpg',
     productSlug: 'tiger-in-tall-grass',
     keywords: ['tiger', 'cat', 'grass', 'amber', 'animal'],
     mood: 'Golden Hour',
@@ -40,7 +38,7 @@ export const STUDIO_LOOKS: StudioLook[] = [
   {
     slug: 'peony-in-full-bloom',
     title: 'Peony in Full Bloom',
-    imageUrl: `${STUDIO_IMAGE_BASE}aadleuuimakeo_ve_miaoda`,
+    imageUrl: '/artworks/peony-in-full-bloom.jpg',
     productSlug: 'peony-in-full-bloom',
     keywords: ['peony', 'flower', 'bloom', 'botanical', 'pink', 'coral'],
     mood: 'Botanical',
@@ -50,7 +48,7 @@ export const STUDIO_LOOKS: StudioLook[] = [
   {
     slug: 'heron-and-moon',
     title: 'Heron & Moon',
-    imageUrl: `${STUDIO_IMAGE_BASE}aadleum5ojafg_ve_miaoda`,
+    imageUrl: '/artworks/heron-and-moon.jpg',
     productSlug: 'heron-and-moon',
     keywords: ['heron', 'moon', 'night', 'bird', 'indigo'],
     mood: 'Ink & Gold',
@@ -60,7 +58,7 @@ export const STUDIO_LOOKS: StudioLook[] = [
   {
     slug: 'koi-and-lotus',
     title: 'Koi & Lotus',
-    imageUrl: `${STUDIO_IMAGE_BASE}aadleukpzjogi_ve_miaoda`,
+    imageUrl: '/artworks/koi-and-lotus.jpg',
     productSlug: 'koi-and-lotus',
     keywords: ['koi', 'fish', 'lotus', 'pond', 'water'],
     mood: 'Botanical',
@@ -70,7 +68,7 @@ export const STUDIO_LOOKS: StudioLook[] = [
   {
     slug: 'mountain-mist-no-3',
     title: 'Mountain Mist No. 3',
-    imageUrl: `${STUDIO_IMAGE_BASE}aadleump5r6gi_ve_miaoda`,
+    imageUrl: '/artworks/mountain-mist-no-3.jpg',
     productSlug: 'mountain-mist-no-3',
     keywords: ['mountain', 'mist', 'landscape', 'ridge', 'ink'],
     mood: 'Minimal',
@@ -80,7 +78,7 @@ export const STUDIO_LOOKS: StudioLook[] = [
   {
     slug: 'bamboo-and-sparrow',
     title: 'Bamboo & Sparrow',
-    imageUrl: `${STUDIO_IMAGE_BASE}aadleuqimikdq_ve_miaoda`,
+    imageUrl: '/artworks/bamboo-and-sparrow.jpg',
     productSlug: 'bamboo-and-sparrow',
     keywords: ['bamboo', 'sparrow', 'green', 'branch', 'bird'],
     mood: 'Botanical',
@@ -90,7 +88,7 @@ export const STUDIO_LOOKS: StudioLook[] = [
   {
     slug: 'crimson-dragon',
     title: 'Crimson Dragon',
-    imageUrl: `${STUDIO_IMAGE_BASE}aadleulhzxabg_ve_miaoda`,
+    imageUrl: '/artworks/crimson-dragon.jpg',
     productSlug: 'crimson-dragon',
     keywords: ['dragon', 'red', 'cloud', 'vermilion', 'myth'],
     mood: 'Ink & Gold',
@@ -100,7 +98,7 @@ export const STUDIO_LOOKS: StudioLook[] = [
   {
     slug: 'persimmon-branch',
     title: 'Persimmon Branch',
-    imageUrl: `${STUDIO_IMAGE_BASE}aadleuqvqskjq_ve_miaoda`,
+    imageUrl: '/artworks/persimmon-branch.jpg',
     productSlug: 'persimmon-branch',
     keywords: ['persimmon', 'autumn', 'fruit', 'branch', 'orange'],
     mood: 'Golden Hour',
@@ -110,7 +108,7 @@ export const STUDIO_LOOKS: StudioLook[] = [
   {
     slug: 'harvest-moon',
     title: 'Harvest Moon',
-    imageUrl: `${STUDIO_IMAGE_BASE}aadleunk4nwgo_ve_miaoda`,
+    imageUrl: '/artworks/harvest-moon.jpg',
     productSlug: 'harvest-moon',
     keywords: ['moon', 'abstract', 'circle', 'arc', 'geometric', 'harvest'],
     mood: 'Minimal',
