@@ -1,3 +1,4 @@
+import fs from 'node:fs';
 import path from 'path';
 import { defineConfig } from '@lark-apaas/coding-preset-vite-react';
 
@@ -78,8 +79,66 @@ function neutralizePlatformWatermark() {
   };
 }
 
+// 非 fullstack（Vercel 等纯静态）构建时，preset 的 htmlOutput 会把入口 HTML
+// 落到 dist/client/client/index.html（多套一层 client/），且保留服务端 HBS 占位符。
+// 这里在构建收尾时把 HTML 提到 dist/client/index.html，并替换占位符为静态站默认值，
+// 使 outputDirectory=dist/client 的 Vercel 部署能直接拿到干净的入口页。
+function finalizeStaticHtml(outDir: string) {
+  return {
+    name: 'golden-stalk-finalize-static-html',
+    enforce: 'post' as const,
+    apply: 'build' as const,
+    closeBundle() {
+      const root = path.resolve(outDir);
+      const nested = path.join(root, 'client', 'index.html');
+      const target = path.join(root, 'index.html');
+
+      // 找到入口 HTML：优先错位的内层，其次已在根部的。
+      const source = fs.existsSync(nested)
+        ? nested
+        : fs.existsSync(target)
+          ? target
+          : null;
+      if (!source) return;
+
+      let html = fs.readFileSync(source, 'utf8');
+
+      // 替换平台服务端模板占位符为静态站默认值。
+      const defaults: Record<string, string> = {
+        '{{appName}}': 'Golden Stalk',
+        '{{appDescription}}': 'Golden Stalk — Handmade straw marquetry art gallery',
+        '{{appAvatar}}': '/favicon.svg',
+        '{{environment}}': 'production',
+        '{{basename}}': '/',
+      };
+      for (const [token, value] of Object.entries(defaults)) {
+        html = html.split(token).join(value);
+      }
+      // 三花括号变体与其余成对的双括号占位符统一替换为空串。
+      html = html.replace(/\{\{\{?[\w]+\}?\}\}/g, '');
+
+      // 平台窗口变量：静态站无平台身份，置空以免残留模板字符串。
+      html = html.replace(/(window\.(?:appId|userId|tenantId|userName|csrfToken)\s*=\s*)"[^"]*";/g, '$1"";');
+
+      fs.writeFileSync(target, html, 'utf8');
+      // 移除错位的内层 HTML，避免部署产物里出现两份入口。
+      if (source === nested) {
+        try {
+          fs.unlinkSync(nested);
+        } catch {
+          /* ignore */
+        }
+      }
+    },
+  };
+}
+
 export default defineConfig({
-  plugins: [neutralizePlatformWatermark(), stripExternalPlatformTags()],
+  plugins: [
+    neutralizePlatformWatermark(),
+    stripExternalPlatformTags(),
+    finalizeStaticHtml(path.resolve(__dirname, 'dist/client')),
+  ],
   resolve: {
     alias: {
       '@': path.resolve(__dirname, 'client/src'),

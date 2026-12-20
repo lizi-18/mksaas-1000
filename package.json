@@ -26,7 +26,7 @@
     "oxlint": "oxlint . --quiet",
     "precommit": "node scripts/hooks/run-precommit.js",
     "prepare": "chmod +x .githooks/pre-commit 2>/dev/null; git config core.hooksPath .githooks 2>/dev/null || true",
-    "postinstall": "fullstack-cli action-plugin init"
+    "postinstall": "node -e \"const cp=require('child_process');const probe=process.platform==='win32'?'where fullstack-cli':'command -v fullstack-cli';try{cp.execSync(probe,{stdio:'ignore'});cp.execSync('fullstack-cli action-plugin init',{stdio:'inherit'})}catch(e){console.log('[postinstall] fullstack-cli unavailable, skipped')}\""
   },
   "dependencies": {
     "@lark-apaas/fullstack-nestjs-core": "^1.1.86",
