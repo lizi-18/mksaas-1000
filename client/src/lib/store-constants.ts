@@ -1,5 +1,5 @@
 export const STORE_IMAGES = {
-  hero: '/images/hero.jpg',
+  hero: '/images/hero-gallery.jpg',
   craftHands: '/images/craft-hands.jpg',
   strawMacro: '/images/straw-macro.jpg',
 } as const;
