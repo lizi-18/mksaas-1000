@@ -9,7 +9,7 @@ import type {
   ProductDetailResponse,
   ProductListResponse,
   ProductSort,
-} from '@shared/api.interface';
+} from '../../../../docs/shared/api.interface';
 import { ensureAllowed } from '../http';
 
 export interface ProductListParams {

@@ -1,6 +1,6 @@
 import React, { useMemo } from 'react';
 import { useProducts } from '@client/src/hooks/use-store';
-import type { Product } from '@shared/api.interface';
+import type { Product } from '../../../../docs/shared/api.interface';
 import HomeHero from './components/HomeHero';
 import SelectedWorks from './components/SelectedWorks';
 import HeritageFeature from './components/HeritageFeature';

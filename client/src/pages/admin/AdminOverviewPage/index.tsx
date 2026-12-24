@@ -20,7 +20,7 @@ import { cn } from '@/lib/utils';
 import {
   formatUsdExact,
   type AdminOrderSummary,
-} from '@shared/api.interface';
+} from '../../../../../docs/shared/api.interface';
 import AdminErrorState from '../components/AdminErrorState';
 import AdminPageHeader from '../components/AdminPageHeader';
 import DemoTag from '../components/DemoTag';

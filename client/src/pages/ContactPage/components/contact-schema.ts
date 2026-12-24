@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { CONTACT_TOPICS } from '@shared/api.interface';
+import { CONTACT_TOPICS } from '../../../../../docs/shared/api.interface';
 
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 

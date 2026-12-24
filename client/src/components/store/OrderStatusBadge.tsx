@@ -3,7 +3,7 @@ import {
   ORDER_STATUS_LABELS,
   ORDER_STATUS_LABELS_ZH,
   type OrderStatus,
-} from '@shared/api.interface';
+} from '../../../../docs/shared/api.interface';
 import { cn } from '@/lib/utils';
 
 const STATUS_STYLES: Record<OrderStatus, string> = {

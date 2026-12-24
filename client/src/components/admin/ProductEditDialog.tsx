@@ -28,7 +28,7 @@ import { Input } from '@/components/ui/input';
 import { Switch } from '@/components/ui/switch';
 import { useUpdateProduct } from '@/hooks/use-admin';
 import { getApiErrorMessage } from '@/lib/api-error';
-import type { Product, UpdateProductRequest } from '@shared/api.interface';
+import type { Product, UpdateProductRequest } from '../../../../docs/shared/api.interface';
 
 const PRICE_PATTERN = /^\d+(\.\d{1,2})?$/;
 const STOCK_PATTERN = /^\d+$/;

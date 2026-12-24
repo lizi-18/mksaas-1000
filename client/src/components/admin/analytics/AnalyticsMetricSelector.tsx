@@ -6,7 +6,7 @@ import {
   ANALYTICS_METRIC_LABELS_ZH,
   type AnalyticsMetricKey,
   type AnalyticsMetricTotals,
-} from '@shared/api.interface';
+} from '../../../../../docs/shared/api.interface';
 import { formatCount } from './analytics-format';
 
 interface AnalyticsDeltaProps {

@@ -1,5 +1,5 @@
 import { Body, Controller, HttpCode, HttpStatus, Post } from '@nestjs/common';
-import type { ConciergeChatResponse } from '@shared/api.interface';
+import type { ConciergeChatResponse } from '../../../docs/shared/api.interface';
 import { ConciergeService } from './concierge.service';
 import { ConciergeChatDto } from './concierge.dto';
 

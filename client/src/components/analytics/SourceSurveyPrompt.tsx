@@ -15,7 +15,7 @@ import {
   SURVEY_SOURCES,
   SURVEY_SOURCE_LABELS,
   type SurveySource,
-} from '@shared/api.interface';
+} from '../../../../docs/shared/api.interface';
 import { cn } from '@/lib/utils';
 
 const PROMPT_DELAY_MS = 1800;

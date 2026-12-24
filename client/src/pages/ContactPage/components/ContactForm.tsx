@@ -37,7 +37,7 @@ import {
   CONTACT_TOPIC_LABELS,
   type ContactMessageRequest,
   type ContactTopic,
-} from '@shared/api.interface';
+} from '../../../../../docs/shared/api.interface';
 import {
   CONTACT_DEFAULT_VALUES,
   contactSchema,

@@ -5,7 +5,7 @@ import {
   isShipmentStatus,
   type OrderDetail,
   type ShipmentStatus,
-} from '@shared/api.interface';
+} from '../../../../../docs/shared/api.interface';
 
 interface OrderSummaryPanelProps {
   order: OrderDetail;

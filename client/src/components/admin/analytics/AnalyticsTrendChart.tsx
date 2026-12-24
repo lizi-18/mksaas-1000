@@ -6,7 +6,7 @@ import {
   ANALYTICS_METRIC_LABELS_ZH,
   type AnalyticsMetricKey,
   type AnalyticsTrendPoint,
-} from '@shared/api.interface';
+} from '../../../../../docs/shared/api.interface';
 import AnalyticsEmptyState from './AnalyticsEmptyState';
 
 const CURRENT_COLOR = '#8c422c';

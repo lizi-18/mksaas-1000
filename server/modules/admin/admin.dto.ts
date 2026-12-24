@@ -15,8 +15,8 @@ import type {
   AdminLoginRequest,
   ShipOrderRequest,
   UpdateProductRequest,
-} from '@shared/api.interface';
-import { CARRIERS, ORDER_STATUSES } from '@shared/api.interface';
+} from '../../../docs/shared/api.interface';
+import { CARRIERS, ORDER_STATUSES } from '../../../docs/shared/api.interface';
 
 export class AdminAnalyticsQueryDto {
   @IsOptional()

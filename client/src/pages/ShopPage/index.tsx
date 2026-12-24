@@ -31,7 +31,7 @@ import {
   type Product,
   type ProductCategory,
   type ProductSort,
-} from '@shared/api.interface';
+} from '../../../../docs/shared/api.interface';
 
 interface SortOption {
   value: ProductSort;

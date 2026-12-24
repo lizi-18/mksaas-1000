@@ -4,7 +4,7 @@ import type {
   AnalyticsEventResponse,
   SourceSurveyRequest,
   SourceSurveyResponse,
-} from '@shared/api.interface';
+} from '../../../../docs/shared/api.interface';
 import { ensureAllowed } from '../http';
 
 export async function trackEvent(body: AnalyticsEventRequest): Promise<AnalyticsEventResponse> {

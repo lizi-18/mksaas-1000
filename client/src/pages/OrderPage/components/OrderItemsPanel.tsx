@@ -5,7 +5,7 @@ import {
   formatUsdExact,
   type OrderDetail,
   type OrderItem,
-} from '@shared/api.interface';
+} from '../../../../../docs/shared/api.interface';
 
 interface OrderItemsPanelProps {
   order: OrderDetail;

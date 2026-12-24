@@ -16,7 +16,7 @@ import {
   type ShipmentInfo,
   type ShipmentStatus,
   type ShippingAddress,
-} from '@shared/api.interface';
+} from '../../../docs/shared/api.interface';
 
 type ShopOrderRow = typeof shopOrder.$inferSelect;
 type OrderItemRow = typeof orderItem.$inferSelect;

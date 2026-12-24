@@ -5,7 +5,7 @@ import type {
   AnalyticsCountryRow,
   AnalyticsDeviceRow,
   AnalyticsSurveyRow,
-} from '@shared/api.interface';
+} from '../../../../../docs/shared/api.interface';
 import AnalyticsRankCard, { type AnalyticsRankRow } from './AnalyticsRankCard';
 import { formatCount } from './analytics-format';
 

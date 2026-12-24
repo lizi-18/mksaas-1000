@@ -45,7 +45,7 @@ import {
   PRODUCT_CATEGORY_LABELS,
   formatUsd,
   type Product,
-} from '@shared/api.interface';
+} from '../../../../docs/shared/api.interface';
 import { UniversalLink } from '@lark-apaas/client-toolkit/components/UniversalLink';
 
 function readHttpStatus(error: unknown): number | undefined {

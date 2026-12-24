@@ -14,7 +14,7 @@ import {
 } from '@/components/ui/sheet';
 import { Textarea } from '@/components/ui/textarea';
 import { cn } from '@/lib/utils';
-import type { ConciergeMessage } from '@shared/api.interface';
+import type { ConciergeMessage } from '../../../../docs/shared/api.interface';
 
 interface ChatMessage {
   id: string;

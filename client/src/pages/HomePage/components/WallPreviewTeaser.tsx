@@ -4,7 +4,7 @@ import { ArrowUpRight } from 'lucide-react';
 import { Image } from '@/components/ui/image';
 import { Button } from '@/components/ui/button';
 import { ROOM_SCENES, STORE_IMAGES, type RoomScene } from '@client/src/lib/store-constants';
-import type { Product } from '@shared/api.interface';
+import type { Product } from '../../../../../docs/shared/api.interface';
 
 interface WallPreviewTeaserProps {
   artwork: Product | null;

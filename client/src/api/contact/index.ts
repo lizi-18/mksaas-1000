@@ -2,7 +2,7 @@ import { axiosForBackend } from '@lark-apaas/client-toolkit/utils/getAxiosForBac
 import type {
   ContactMessageRequest,
   ContactMessageResponse,
-} from '@shared/api.interface';
+} from '../../../../docs/shared/api.interface';
 import { ensureAllowed } from '../http';
 
 export async function submitContactMessage(

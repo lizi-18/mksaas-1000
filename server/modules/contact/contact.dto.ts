@@ -14,8 +14,8 @@ import {
 import type {
   ContactMessageRequest,
   UpdateContactMessageRequest,
-} from '@shared/api.interface';
-import { CONTACT_TOPICS, MESSAGE_STATUSES } from '@shared/api.interface';
+} from '../../../docs/shared/api.interface';
+import { CONTACT_TOPICS, MESSAGE_STATUSES } from '../../../docs/shared/api.interface';
 
 export class CreateContactMessageDto implements ContactMessageRequest {
   @Transform(({ value }) => (typeof value === 'string' ? value.trim() : value))

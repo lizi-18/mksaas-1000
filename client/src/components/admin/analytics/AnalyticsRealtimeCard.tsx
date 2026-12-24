@@ -6,7 +6,7 @@ import type {
   AdminAnalyticsResponse,
   AnalyticsCountryRow,
   AnalyticsRealtimeMinute,
-} from '@shared/api.interface';
+} from '../../../../../docs/shared/api.interface';
 import AnalyticsCard from './AnalyticsCard';
 import AnalyticsRealtimeDialog from './AnalyticsRealtimeDialog';
 import { formatCount, formatShare, sharePercent } from './analytics-format';

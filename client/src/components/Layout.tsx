@@ -5,7 +5,7 @@ import { useCart } from '@client/src/context/CartContext';
 import ConciergeWidget from '@client/src/components/concierge/ConciergeWidget';
 import AnalyticsTracker from '@client/src/components/analytics/AnalyticsTracker';
 import SourceSurveyPrompt from '@client/src/components/analytics/SourceSurveyPrompt';
-import { CONTACT_EMAIL } from '@shared/api.interface';
+import { CONTACT_EMAIL } from '../../../docs/shared/api.interface';
 import { UniversalLink } from '@lark-apaas/client-toolkit/components/UniversalLink';
 
 const navItems = [

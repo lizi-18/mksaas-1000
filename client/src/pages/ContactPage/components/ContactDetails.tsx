@@ -14,7 +14,7 @@ import { Button } from '@/components/ui/button';
 import { Image } from '@/components/ui/image';
 import EditionPlaque from '@/components/store/EditionPlaque';
 import { STORE_IMAGES } from '@client/src/lib/store-constants';
-import { CONTACT_EMAIL } from '@shared/api.interface';
+import { CONTACT_EMAIL } from '../../../../../docs/shared/api.interface';
 import { UniversalLink } from '@lark-apaas/client-toolkit/components/UniversalLink';
 
 interface ContactNote {

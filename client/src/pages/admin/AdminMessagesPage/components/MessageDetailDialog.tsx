@@ -53,7 +53,7 @@ import {
   type ContactMessage,
   type MessageStatus,
   type UpdateContactMessageRequest,
-} from '@shared/api.interface';
+} from '../../../../../../docs/shared/api.interface';
 import DemoTag from '../../components/DemoTag';
 import MessageStatusBadge from './MessageStatusBadge';
 import { UniversalLink } from '@lark-apaas/client-toolkit/components/UniversalLink';

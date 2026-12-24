@@ -15,7 +15,7 @@ import type {
   ShipOrderRequest,
   UpdateContactMessageRequest,
   UpdateProductRequest,
-} from '@shared/api.interface';
+} from '../../../../docs/shared/api.interface';
 import { ensureAllowed } from '../http';
 
 export interface AdminOrderListParams {

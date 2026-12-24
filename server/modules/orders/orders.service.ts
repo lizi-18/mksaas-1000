@@ -22,7 +22,7 @@ import {
   type CreateOrderResponse,
   type OrderDetail,
   type PayOrderResponse,
-} from '@shared/api.interface';
+} from '../../../docs/shared/api.interface';
 import { loadOrderDetail, mapPayment } from './order.mapper';
 import type { CreateOrderDto, PayOrderDto } from './orders.dto';
 

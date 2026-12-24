@@ -11,7 +11,7 @@ import {
 import type {
   AnalyticsRecentEvent,
   AnalyticsRealtimeMinute,
-} from '@shared/api.interface';
+} from '../../../../../docs/shared/api.interface';
 import AnalyticsEmptyState from './AnalyticsEmptyState';
 import { deviceTypeLabel, formatClock, formatCount } from './analytics-format';
 

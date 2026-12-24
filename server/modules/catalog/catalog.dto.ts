@@ -1,6 +1,6 @@
 import { Transform, Type } from 'class-transformer';
 import { IsIn, IsInt, IsOptional, IsString, Max, MaxLength, Min } from 'class-validator';
-import { PRODUCT_CATEGORIES, PRODUCT_SORTS } from '@shared/api.interface';
+import { PRODUCT_CATEGORIES, PRODUCT_SORTS } from '../../../docs/shared/api.interface';
 
 export class ProductListQueryDto {
   @IsOptional()

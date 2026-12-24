@@ -47,7 +47,7 @@ import {
   type AnalyticsTopPageRow,
   type AnalyticsTrendPoint,
   type SourceSurveyResponse,
-} from '@shared/api.interface';
+} from '../../../docs/shared/api.interface';
 import type { AnalyticsEventDto, SourceSurveyDto } from './analytics.dto';
 import {
   classifyTrafficChannel,

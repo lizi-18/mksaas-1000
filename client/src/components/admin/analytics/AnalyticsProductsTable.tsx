@@ -1,6 +1,6 @@
 import React from 'react';
 import { Table, type TableColumnsType } from '@lark-apaas/client-toolkit/antd-table';
-import type { AnalyticsProductRow } from '@shared/api.interface';
+import type { AnalyticsProductRow } from '../../../../../docs/shared/api.interface';
 import { formatConversionRate, formatCount } from './analytics-format';
 
 const columns: TableColumnsType<AnalyticsProductRow> = [

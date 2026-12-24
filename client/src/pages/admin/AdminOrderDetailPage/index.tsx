@@ -32,7 +32,7 @@ import {
   SHIPMENT_STATUS_LABELS_ZH,
   formatUsdExact,
   type OrderDetail,
-} from '@shared/api.interface';
+} from '../../../../../docs/shared/api.interface';
 import AdminErrorState from '../components/AdminErrorState';
 import DemoTag from '../components/DemoTag';
 import PaymentStatusBadge from '../components/PaymentStatusBadge';

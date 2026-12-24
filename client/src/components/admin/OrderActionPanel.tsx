@@ -25,7 +25,7 @@ import { getApiErrorMessage } from '@/lib/api-error';
 import {
   SHIPMENT_STATUS_LABELS_ZH,
   type OrderDetail,
-} from '@shared/api.interface';
+} from '../../../../docs/shared/api.interface';
 import ShipOrderForm from './ShipOrderForm';
 
 interface OrderActionPanelProps {

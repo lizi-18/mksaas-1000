@@ -19,7 +19,7 @@ import { Input } from '@/components/ui/input';
 import { useAdminLogin } from '@/hooks/use-admin';
 import { getAdminToken, setAdminToken } from '@/lib/admin-auth';
 import { getApiErrorMessage } from '@/lib/api-error';
-import type { AdminLoginRequest } from '@shared/api.interface';
+import type { AdminLoginRequest } from '../../../../../docs/shared/api.interface';
 
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 

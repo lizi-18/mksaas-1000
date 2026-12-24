@@ -8,7 +8,7 @@ import OrderStatusBadge from '@/components/store/OrderStatusBadge';
 import { useGuestOrder } from '@client/src/hooks/use-store';
 import { getApiErrorMessage } from '@client/src/lib/api-error';
 import { recallOrderEmail, rememberOrderEmail } from '@client/src/lib/order-storage';
-import type { OrderStatus } from '@shared/api.interface';
+import type { OrderStatus } from '../../../../docs/shared/api.interface';
 import OrderItemsPanel from './components/OrderItemsPanel';
 import OrderLookupForm from './components/OrderLookupForm';
 import OrderSkeleton from './components/OrderSkeleton';

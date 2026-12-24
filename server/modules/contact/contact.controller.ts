@@ -1,6 +1,6 @@
 import { Body, Controller, HttpCode, HttpStatus, Post, Req } from '@nestjs/common';
 import type { Request } from 'express';
-import type { ContactMessageResponse } from '@shared/api.interface';
+import type { ContactMessageResponse } from '../../../docs/shared/api.interface';
 import { ContactService } from './contact.service';
 import { CreateContactMessageDto } from './contact.dto';
 

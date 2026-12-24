@@ -2,7 +2,7 @@ import dayjs from 'dayjs';
 import {
   DEVICE_TYPE_LABELS_ZH,
   type AnalyticsRangeDays,
-} from '@shared/api.interface';
+} from '../../../../../docs/shared/api.interface';
 
 export function formatCount(value: number): string {
   return value.toLocaleString('zh-CN');

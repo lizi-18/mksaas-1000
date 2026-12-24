@@ -1,5 +1,5 @@
 import React from 'react';
-import type { AnalyticsFunnelStage } from '@shared/api.interface';
+import type { AnalyticsFunnelStage } from '../../../../../docs/shared/api.interface';
 import AnalyticsCard from './AnalyticsCard';
 import AnalyticsEmptyState from './AnalyticsEmptyState';
 import { formatCount } from './analytics-format';

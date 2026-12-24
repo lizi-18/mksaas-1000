@@ -9,7 +9,7 @@ import {
   type AdminAnalyticsResponse,
   type AnalyticsMetricKey,
   type AnalyticsRangeDays,
-} from '@shared/api.interface';
+} from '../../../../../docs/shared/api.interface';
 import AnalyticsCard from '@/components/admin/analytics/AnalyticsCard';
 import AnalyticsFunnelCard from '@/components/admin/analytics/AnalyticsFunnelCard';
 import AnalyticsLoadingSkeleton from '@/components/admin/analytics/AnalyticsLoadingSkeleton';

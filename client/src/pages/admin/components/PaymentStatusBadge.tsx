@@ -1,7 +1,7 @@
 import React from 'react';
 import { Badge } from '@/components/ui/badge';
 import { cn } from '@/lib/utils';
-import type { PaymentStatus } from '@shared/api.interface';
+import type { PaymentStatus } from '../../../../../docs/shared/api.interface';
 
 const PAYMENT_STATUS_LABELS_ZH: Record<PaymentStatus, string> = {
   paid: '已付款',

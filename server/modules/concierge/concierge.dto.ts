@@ -9,7 +9,7 @@ import {
   MinLength,
   ValidateNested,
 } from 'class-validator';
-import type { ConciergeChatRequest, ConciergeMessage } from '@shared/api.interface';
+import type { ConciergeChatRequest, ConciergeMessage } from '../../../docs/shared/api.interface';
 
 export class ConciergeMessageDto implements ConciergeMessage {
   @IsString()

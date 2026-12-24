@@ -23,7 +23,7 @@ import type {
   AdminProfile,
   ContactMessage,
   Product,
-} from '@shared/api.interface';
+} from '../../../docs/shared/api.interface';
 import { AdminService } from './admin.service';
 import { AdminAuthGuard, type AdminRequest } from './admin-auth.guard';
 import { extractAdminToken } from './admin-auth.util';

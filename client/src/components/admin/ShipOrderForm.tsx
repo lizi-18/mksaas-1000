@@ -24,7 +24,7 @@ import {
 } from '@/components/ui/select';
 import { useAdminOrderActions } from '@/hooks/use-admin';
 import { getApiErrorMessage } from '@/lib/api-error';
-import { CARRIERS, type Carrier, type ShipOrderRequest } from '@shared/api.interface';
+import { CARRIERS, type Carrier, type ShipOrderRequest } from '../../../../docs/shared/api.interface';
 
 const isCarrier = (value: string): value is Carrier =>
   CARRIERS.some((carrier) => carrier === value);

@@ -17,7 +17,7 @@ import { Input } from '@/components/ui/input';
 import { usePayOrder } from '@client/src/hooks/use-store';
 import { getApiErrorMessage } from '@client/src/lib/api-error';
 import { trackEvent } from '@client/src/lib/analytics';
-import type { PayOrderRequest } from '@shared/api.interface';
+import type { PayOrderRequest } from '../../../../../docs/shared/api.interface';
 import { paySchema, type PayFormValues } from './payment-schema';
 
 interface PendingPaymentItem {

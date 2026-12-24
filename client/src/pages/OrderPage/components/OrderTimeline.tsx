@@ -2,7 +2,7 @@ import React from 'react';
 import dayjs from 'dayjs';
 import { Check } from 'lucide-react';
 import { cn } from '@/lib/utils';
-import type { OrderDetail, OrderEvent } from '@shared/api.interface';
+import type { OrderDetail, OrderEvent } from '../../../../../docs/shared/api.interface';
 
 interface OrderTimelineProps {
   order: OrderDetail;

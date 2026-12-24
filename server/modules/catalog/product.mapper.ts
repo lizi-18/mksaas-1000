@@ -1,5 +1,5 @@
-import type { Product, ProductCategory } from '@shared/api.interface';
-import { isProductCategory } from '@shared/api.interface';
+import type { Product, ProductCategory } from '../../../docs/shared/api.interface';
+import { isProductCategory } from '../../../docs/shared/api.interface';
 import type { product } from '@server/database/schema';
 
 type ProductRow = typeof product.$inferSelect;

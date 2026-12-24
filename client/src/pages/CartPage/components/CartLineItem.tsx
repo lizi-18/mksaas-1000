@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { Minus, Plus, Trash2 } from 'lucide-react';
 import { Image } from '@/components/ui/image';
 import type { CartLine } from '@client/src/context/CartContext';
-import { formatUsdExact } from '@shared/api.interface';
+import { formatUsdExact } from '../../../../../docs/shared/api.interface';
 
 interface CartLineItemProps {
   line: CartLine;

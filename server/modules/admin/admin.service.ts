@@ -43,7 +43,7 @@ import {
   type AdminProfile,
   type OrderStatus,
   type Product,
-} from '@shared/api.interface';
+} from '../../../docs/shared/api.interface';
 import type {
   AdminLoginDto,
   AdminOrdersQueryDto,

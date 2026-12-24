@@ -1,7 +1,7 @@
 import { Injectable, Logger } from '@nestjs/common';
 import { HttpService } from '@nestjs/axios';
 import { firstValueFrom } from 'rxjs';
-import type { ConciergeChatResponse } from '@shared/api.interface';
+import type { ConciergeChatResponse } from '../../../docs/shared/api.interface';
 import type { ConciergeChatDto } from './concierge.dto';
 
 interface KnowledgeAnswer {

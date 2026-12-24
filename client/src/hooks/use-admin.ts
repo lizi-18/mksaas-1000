@@ -5,7 +5,7 @@ import type {
   ShipOrderRequest,
   UpdateContactMessageRequest,
   UpdateProductRequest,
-} from '@shared/api.interface';
+} from '../../../docs/shared/api.interface';
 
 export function useAdminMe(token: string) {
   return useQuery({

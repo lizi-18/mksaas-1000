@@ -5,7 +5,7 @@ import { useCart } from '@client/src/context/CartContext';
 import {
   calculateShippingCents,
   formatUsdExact,
-} from '@shared/api.interface';
+} from '../../../../../docs/shared/api.interface';
 
 const CheckoutSummary: React.FC = () => {
   const { lines, subtotalCents } = useCart();

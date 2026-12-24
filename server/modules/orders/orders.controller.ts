@@ -12,7 +12,7 @@ import type {
   CreateOrderResponse,
   OrderDetail,
   PayOrderResponse,
-} from '@shared/api.interface';
+} from '../../../docs/shared/api.interface';
 import { OrdersService } from './orders.service';
 import { CreateOrderDto, OrderEmailQueryDto, PayOrderDto } from './orders.dto';
 

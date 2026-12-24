@@ -13,7 +13,7 @@ import {
   EmptyTitle,
 } from '@/components/ui/empty';
 import ProductCard from '@client/src/components/store/ProductCard';
-import type { Product, ProductListResponse } from '@shared/api.interface';
+import type { Product, ProductListResponse } from '../../../../../docs/shared/api.interface';
 
 interface SelectedWorksProps {
   query: UseQueryResult<ProductListResponse, Error>;

@@ -15,8 +15,8 @@ import {
 import type {
   AnalyticsEventRequest,
   SourceSurveyRequest,
-} from '@shared/api.interface';
-import { ANALYTICS_EVENT_TYPES, SURVEY_SOURCES } from '@shared/api.interface';
+} from '../../../docs/shared/api.interface';
+import { ANALYTICS_EVENT_TYPES, SURVEY_SOURCES } from '../../../docs/shared/api.interface';
 
 export class AnalyticsEventDto implements AnalyticsEventRequest {
   @IsString()

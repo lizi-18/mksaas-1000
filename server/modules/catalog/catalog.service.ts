@@ -8,7 +8,7 @@ import {
   type ProductDetailResponse,
   type ProductListResponse,
   type ProductSort,
-} from '@shared/api.interface';
+} from '../../../docs/shared/api.interface';
 import { mapProduct } from './product.mapper';
 import type { ProductListQueryDto } from './catalog.dto';
 

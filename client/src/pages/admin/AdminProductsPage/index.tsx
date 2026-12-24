@@ -21,7 +21,7 @@ import {
   formatUsdExact,
   type Product,
   type ProductCategory,
-} from '@shared/api.interface';
+} from '../../../../../docs/shared/api.interface';
 import AdminErrorState from '../components/AdminErrorState';
 import AdminPageHeader from '../components/AdminPageHeader';
 

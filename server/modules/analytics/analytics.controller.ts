@@ -3,7 +3,7 @@ import type { Request } from 'express';
 import type {
   AnalyticsEventResponse,
   SourceSurveyResponse,
-} from '@shared/api.interface';
+} from '../../../docs/shared/api.interface';
 import { AnalyticsService } from './analytics.service';
 import { AnalyticsEventDto, SourceSurveyDto } from './analytics.dto';
 

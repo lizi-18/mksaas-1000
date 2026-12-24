@@ -1,5 +1,5 @@
 import type { Request } from 'express';
-import type { DeviceType, TrafficChannel } from '@shared/api.interface';
+import type { DeviceType, TrafficChannel } from '../../../docs/shared/api.interface';
 
 export interface DerivedRequestInfo {
   country: string;

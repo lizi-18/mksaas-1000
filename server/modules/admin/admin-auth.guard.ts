@@ -5,7 +5,7 @@ import {
   UnauthorizedException,
 } from '@nestjs/common';
 import type { Request } from 'express';
-import type { AdminProfile } from '@shared/api.interface';
+import type { AdminProfile } from '../../../docs/shared/api.interface';
 import { AdminService } from './admin.service';
 import { extractAdminToken } from './admin-auth.util';
 

@@ -6,7 +6,7 @@ import React, {
   useMemo,
   useState,
 } from 'react';
-import type { Product } from '@shared/api.interface';
+import type { Product } from '../../../docs/shared/api.interface';
 
 export interface CartLine {
   productId: string;

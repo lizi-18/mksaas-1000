@@ -1,5 +1,5 @@
 import { Controller, Get, Param, Query } from '@nestjs/common';
-import type { ProductDetailResponse, ProductListResponse } from '@shared/api.interface';
+import type { ProductDetailResponse, ProductListResponse } from '../../../docs/shared/api.interface';
 import { CatalogService } from './catalog.service';
 import { ProductListQueryDto } from './catalog.dto';
 

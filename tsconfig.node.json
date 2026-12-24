@@ -5,7 +5,7 @@
     "preserveWatchOutput": true,
     "paths": {
       "@server/*": ["./server/*"],
-      "@shared/*": ["./shared/*"]
+      "@shared/*": ["docs/shared/*"]
     },
     "module": "Preserve",
     "moduleResolution": "Bundler",
@@ -15,7 +15,7 @@
   "watchOptions": {
     "excludeDirectories": ["node_modules/**"]
   },
-  "include": ["server/**/*", "shared/**/*.ts"],
+  "include": ["server/**/*", "docs/shared/**/*.ts"],
   "exclude": [
     "server/mcp/ui",
     "node_modules",

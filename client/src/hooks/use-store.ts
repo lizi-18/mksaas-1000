@@ -1,6 +1,6 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import * as storeApi from '@client/src/api/store';
-import type { CreateOrderRequest, PayOrderRequest } from '@shared/api.interface';
+import type { CreateOrderRequest, PayOrderRequest } from '../../../docs/shared/api.interface';
 
 export function useProducts(params: storeApi.ProductListParams) {
   return useQuery({

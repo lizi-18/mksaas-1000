@@ -9,7 +9,7 @@ import {
   formatUsd,
   PRODUCT_CATEGORY_LABELS,
   type Product,
-} from '@shared/api.interface';
+} from '../../../../docs/shared/api.interface';
 
 interface ProductCardProps {
   product: Product;

@@ -19,7 +19,7 @@ import type {
   CustomerInfo,
   PayOrderRequest,
   ShippingAddress,
-} from '@shared/api.interface';
+} from '../../../../docs/shared/api.interface';
 import AddressSection from './components/AddressSection';
 import CheckoutSummary from './components/CheckoutSummary';
 import ContactSection from './components/ContactSection';

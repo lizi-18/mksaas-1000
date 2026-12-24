@@ -18,7 +18,7 @@ import {
   type ContactMessage,
   type ContactMessageResponse,
   type MessageStatus,
-} from '@shared/api.interface';
+} from '../../../docs/shared/api.interface';
 import type {
   AdminMessagesQueryDto,
   CreateContactMessageDto,

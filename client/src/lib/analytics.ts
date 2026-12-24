@@ -3,7 +3,7 @@ import * as analyticsApi from '@client/src/api/analytics';
 import type {
   AnalyticsEventRequest,
   AnalyticsEventType,
-} from '@shared/api.interface';
+} from '../../../docs/shared/api.interface';
 
 const VISITOR_KEY = 'gs_visitor_id_v1';
 const SESSION_KEY = 'gs_session_id_v1';

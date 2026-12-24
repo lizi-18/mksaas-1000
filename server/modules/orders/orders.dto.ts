@@ -22,7 +22,7 @@ import type {
   CustomerInfo,
   PayOrderRequest,
   ShippingAddress,
-} from '@shared/api.interface';
+} from '../../../docs/shared/api.interface';
 
 export class CreateOrderItemDto implements CreateOrderItemInput {
   @IsUUID()

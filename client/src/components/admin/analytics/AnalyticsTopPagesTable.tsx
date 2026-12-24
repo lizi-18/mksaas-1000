@@ -1,6 +1,6 @@
 import React from 'react';
 import { Table, type TableColumnsType } from '@lark-apaas/client-toolkit/antd-table';
-import type { AnalyticsTopPageRow } from '@shared/api.interface';
+import type { AnalyticsTopPageRow } from '../../../../../docs/shared/api.interface';
 import { formatCount } from './analytics-format';
 
 const columns: TableColumnsType<AnalyticsTopPageRow> = [

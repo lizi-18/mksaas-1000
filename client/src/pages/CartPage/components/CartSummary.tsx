@@ -8,7 +8,7 @@ import {
   calculateShippingCents,
   formatUsd,
   formatUsdExact,
-} from '@shared/api.interface';
+} from '../../../../../docs/shared/api.interface';
 
 interface CartSummaryProps {
   subtotalCents: number;
